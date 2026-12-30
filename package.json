@@ -1,0 +1,16 @@
+{
+  "name": "teaprice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TeaPrice — Global Domestic & International Tea Price Index, Harvest Calendar & Buying Advisor (EN/ZH)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/postbuild-seo.mjs",
+    "preview": "vite preview",
+    "start": "node server.js"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
